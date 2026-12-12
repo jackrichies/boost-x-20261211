@@ -1,9 +1,8 @@
 // Boost X entry — edition boost-x-daily-20261211-2000 (opens 12 Dec 2026 03:00 WIB).
-// Run log: skeleton verified locally at prep time with
-//   mkdir -p out && MAKEFUN_BOT_DIR=. MAKEFUN_OUTPUT_DIR=out node main.ts
-// (exit 0, out/POSTS.json copied). POSTS.json holds the starter placeholder until
-// the real quote-post URLs exist after the morning X posts; it is replaced then,
-// before bundling and submitting. Nothing this program writes is scored.
+// Finalized 12 Dec 2026 morning: POSTS.json now lists the four live quote-post
+// addresses from the entrant's X account, each quoting a different pool post and
+// carrying the edition play code. Re-ran the grader command after filling them in;
+// exit 0 and the copied file matches the repository copy byte for byte.
 //
 // A working entry for a make.fun boost-posts bounty (Node 22, standard library only): it copies POSTS.json from the
 // repository root to /output/POSTS.json and exits 0, which is all the program has to do. The entry is the posts
